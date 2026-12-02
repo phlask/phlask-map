@@ -8,7 +8,7 @@ PHLASK is a web application that helps users find free community resources in Ph
 
 ## Common Commands
 
-````bash
+```bash
 # Development
 pnpm install          # Install dependencies
 pnpm start            # Start dev server at localhost:5173
@@ -27,6 +27,7 @@ pnpm format           # Format src files with Prettier
 pnpm build            # Production build
 pnpm storybook        # Run Storybook on port 6006
 pnpm generate-icons   # Convert SVGs in src/assets/icons to React components
+```
 
 ## Architecture
 
@@ -115,7 +116,7 @@ gh pr create --base develop
 
 ### 6. Verify Preview
 
-- PR triggers deploy to https://test.phlask.me/ (~5 minutes)
+- PR triggers deploy to <https://test.phlask.me/> (~5 minutes)
 - Visually verify the deployed preview before merging
 
 ### 7. Check CI Results
@@ -146,4 +147,3 @@ If CI fails:
 3. Run relevant tests locally (`pnpm test` or `pnpm test:mobile`)
 4. Commit and push the fix
 5. Monitor the new CI run with `gh run watch`
-````
