@@ -8,7 +8,7 @@ PHLASK is a web application that helps users find free community resources in Ph
 
 ## Common Commands
 
-```bash
+````bash
 # Development
 pnpm install          # Install dependencies
 pnpm start            # Start dev server at localhost:5173
@@ -27,30 +27,6 @@ pnpm format           # Format src files with Prettier
 pnpm build            # Production build
 pnpm storybook        # Run Storybook on port 6006
 pnpm generate-icons   # Convert SVGs in src/assets/icons to React components
-
-# Database
-node --experimental-strip-types scripts/fetch-supabase.ts <table> [options]  # Fetch entries from Supabase
-```
-
-### Fetching Supabase Data
-
-Use the fetch script to query Supabase tables directly:
-
-```bash
-# Basic usage - fetch from a table
-node --experimental-strip-types scripts/fetch-supabase.ts resources
-
-# Fetch with options
-node --experimental-strip-types scripts/fetch-supabase.ts contact_submissions --pretty --order created_at --limit 10
-
-# Options:
-#   --limit, -l   Number of entries to fetch (default: 100)
-#   --order, -o   Column to order by (descending, most recent first)
-#   --pretty, -p  Pretty print JSON output
-#   --help, -h    Show help message
-```
-
-Known tables: `resources`, `contributors`, `contact_submissions`
 
 ## Architecture
 
@@ -170,3 +146,4 @@ If CI fails:
 3. Run relevant tests locally (`pnpm test` or `pnpm test:mobile`)
 4. Commit and push the fix
 5. Monitor the new CI run with `gh run watch`
+````
