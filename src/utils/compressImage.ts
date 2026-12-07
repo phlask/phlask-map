@@ -2,6 +2,7 @@ import Compressor from 'compressorjs';
 
 const MAX_IMAGE_BYTES = 5 * 1024 * 1024;
 const MAX_IMAGE_DIMENSION = 2048;
+const IMAGE_QUALITY = 0.8;
 
 const renameToJpeg = (blob: Blob, original: File) => {
   const baseName = original.name.replace(/\.[^.]+$/, '') || 'image';
@@ -18,7 +19,7 @@ const compressToBlob = (file: File) =>
       maxHeight: MAX_IMAGE_DIMENSION,
       mimeType: 'image/jpeg',
       convertSize: MAX_IMAGE_BYTES,
-      quality: 0.8,
+      quality: IMAGE_QUALITY,
       success: resolve,
       error: reject
     });
