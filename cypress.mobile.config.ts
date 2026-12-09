@@ -4,6 +4,7 @@ import fs from 'node:fs/promises';
 
 export default defineConfig({
   e2e: {
+    allowCypressEnv: false,
     watchForFileChanges: false,
     specPattern: 'cypress/e2e/mobile/*.cy.{js,jsx,ts,tsx}',
     baseUrl: 'http://localhost:5173',
