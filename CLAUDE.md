@@ -27,30 +27,7 @@ pnpm format           # Format src files with Prettier
 pnpm build            # Production build
 pnpm storybook        # Run Storybook on port 6006
 pnpm generate-icons   # Convert SVGs in src/assets/icons to React components
-
-# Database
-node --experimental-strip-types scripts/fetch-supabase.ts <table> [options]  # Fetch entries from Supabase
 ```
-
-### Fetching Supabase Data
-
-Use the fetch script to query Supabase tables directly:
-
-```bash
-# Basic usage - fetch from a table
-node --experimental-strip-types scripts/fetch-supabase.ts resources
-
-# Fetch with options
-node --experimental-strip-types scripts/fetch-supabase.ts contact_submissions --pretty --order created_at --limit 10
-
-# Options:
-#   --limit, -l   Number of entries to fetch (default: 100)
-#   --order, -o   Column to order by (descending, most recent first)
-#   --pretty, -p  Pretty print JSON output
-#   --help, -h    Show help message
-```
-
-Known tables: `resources`, `contributors`, `contact_submissions`
 
 ## Architecture
 
@@ -139,7 +116,7 @@ gh pr create --base develop
 
 ### 6. Verify Preview
 
-- PR triggers deploy to https://test.phlask.me/ (~5 minutes)
+- PR triggers deploy to <https://test.phlask.me/> (~5 minutes)
 - Visually verify the deployed preview before merging
 
 ### 7. Check CI Results
