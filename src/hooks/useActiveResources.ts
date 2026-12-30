@@ -8,6 +8,7 @@ const useActiveResources = () => {
 
   const { data = [] } = useGetResourcesQuery({
     resourceType,
+    status: 'OPERATIONAL',
     filters: activeFilters
   });
 
